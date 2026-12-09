@@ -18,13 +18,26 @@ Le fichier n'étant pas signé numériquement, Windows peut afficher l'avertisse
 
 Le logiciel vérifie lui-même s'il existe une version plus récente et l'indique sur l'écran d'accueil.
 
-Pour vérifier que le fichier téléchargé est bien l'original, comparez son empreinte SHA-256 à celle indiquée dans les notes de la version. Dans PowerShell :
-
-```powershell
-Get-FileHash .\GC-SUITE.exe
-```
-
 Téléchargez GC-SUITE uniquement depuis cette page.
+
+### Vérifier le fichier téléchargé (facultatif)
+
+Chaque version publiée indique l'empreinte SHA-256 de son `GC-SUITE.exe` : une suite de 64 caractères calculée à partir du contenu du fichier. Si un seul octet du fichier change (fichier abîmé pendant le téléchargement, ou modifié par quelqu'un), l'empreinte devient complètement différente. Comparer les deux empreintes permet donc de s'assurer que l'on a exactement le fichier publié.
+
+1. Dans la page de la version (section [Releases](../../releases/latest)), repérez la partie **Vérification** et l'empreinte affichée.
+2. Ouvrez le dossier où se trouve `GC-SUITE.exe` (en général **Téléchargements**).
+3. Cliquez dans la barre d'adresse de l'explorateur, tapez `powershell` puis appuyez sur **Entrée** : une fenêtre PowerShell s'ouvre directement dans ce dossier.
+4. Tapez la commande suivante puis appuyez sur **Entrée** :
+
+   ```powershell
+   Get-FileHash .\GC-SUITE.exe
+   ```
+
+5. Comparez la valeur de la colonne **Hash** avec l'empreinte de la page de la version.
+
+Si les deux valeurs sont identiques, le fichier est l'original. Si elles diffèrent, supprimez le fichier et téléchargez-le de nouveau depuis cette page.
+
+Si le fichier téléchargé porte un autre nom (par exemple `GC-SUITE (1).exe`), adaptez la commande : `Get-FileHash ".\GC-SUITE (1).exe"`.
 
 ## Fonctionnalités
 
