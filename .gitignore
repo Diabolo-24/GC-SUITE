@@ -1,0 +1,8 @@
+*.exe
+*.pdb
+*.obj
+__pycache__/
+gtest.html
+*.tmp
+Thumbs.db
+desktop.ini
