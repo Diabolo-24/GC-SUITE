@@ -4,7 +4,7 @@ GC-SUITE est un logiciel d'automatisme conçu pour l'enseignement. Il réunit da
 
 Il s'adresse aux élèves et aux étudiants (bac pro, BTS, IUT) comme aux enseignants qui préparent leurs séances et leurs corrigés.
 
-https://github.com/user-attachments/assets/58673433-60eb-4e08-a1ed-3a5d77ac742d
+https://github.com/user-attachments/assets/18b4a683-69e3-4b8b-a940-64da13a73146
 
 ## Téléchargement
 
