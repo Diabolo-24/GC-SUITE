@@ -6,6 +6,8 @@ Il s'adresse aux élèves et aux étudiants (bac pro, BTS, IUT) comme aux enseig
 
 https://github.com/user-attachments/assets/18b4a683-69e3-4b8b-a940-64da13a73146
 
+La vidéo en haute qualité est disponible ici : [GC-SUITE-presentation.mp4](video/GC-SUITE-presentation.mp4).
+
 ## Téléchargement
 
 La dernière version se trouve dans la section [Releases](../../releases/latest). Téléchargez `GC-SUITE.exe` puis lancez-le : aucune installation n'est nécessaire.
@@ -15,6 +17,14 @@ Configuration requise : Windows 10 ou 11.
 Le fichier n'étant pas signé numériquement, Windows peut afficher l'avertissement « Éditeur inconnu ». Cliquez sur **Exécuter** (ou sur **Informations complémentaires**, puis **Exécuter quand même**).
 
 Le logiciel vérifie lui-même s'il existe une version plus récente et l'indique sur l'écran d'accueil.
+
+Pour vérifier que le fichier téléchargé est bien l'original, comparez son empreinte SHA-256 à celle indiquée dans les notes de la version. Dans PowerShell :
+
+```powershell
+Get-FileHash .\GC-SUITE.exe
+```
+
+Téléchargez GC-SUITE uniquement depuis cette page.
 
 ## Fonctionnalités
 
@@ -66,6 +76,7 @@ Le projet et les fichiers à télécharger sont hébergés par GitHub, Inc., 88 
 © 2026 Quentin Vasseur. Tous droits réservés.
 Le logiciel, son interface, ses visuels et la vidéo de présentation sont protégés par le droit d'auteur. Le téléchargement et l'utilisation de GC-SUITE sont gratuits. Toute copie, modification, décompilation ou redistribution, en tout ou partie, est interdite sans l'accord écrit de l'auteur.
 GC-SUITE est un logiciel à but éducatif : il ne doit pas être vendu ni intégré à une offre commerciale.
+Les conditions complètes figurent dans le fichier [LICENSE](LICENSE).
 
 Le GRAFCET (norme IEC 60848) et le GEMMA sont des outils de description normalisés ou publics ; GC-SUITE n'est affilié à aucun organisme de normalisation. Les noms Microsoft, Windows, GitHub, Claude et Anthropic appartiennent à leurs propriétaires respectifs.
 
