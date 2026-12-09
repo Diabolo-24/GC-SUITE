@@ -92,6 +92,7 @@ GC-SUITE est un logiciel à but éducatif : il ne doit pas être vendu ni intég
 Les conditions complètes figurent dans le fichier [LICENSE](LICENSE).
 
 Le GRAFCET (norme IEC 60848) et le GEMMA sont des outils de description normalisés ou publics ; GC-SUITE n'est affilié à aucun organisme de normalisation. Les noms Microsoft, Windows, GitHub, Claude et Anthropic appartiennent à leurs propriétaires respectifs.
+Les robots et machines des maquettes 3D sont des modèles génériques dessinés pour l'enseignement ; ils ne représentent aucun produit ni aucune marque de constructeur.
 
 **Absence de garantie**
 GC-SUITE est fourni « tel quel », sans garantie d'aucune sorte. C'est un outil d'apprentissage et de simulation : il ne doit pas servir à piloter une installation réelle. L'auteur ne pourra être tenu responsable d'un dommage lié à son utilisation.
