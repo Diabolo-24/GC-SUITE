@@ -50,7 +50,7 @@ Tutoriels intégrés, exemples prêts à ouvrir, et deux modes d'interface : Bas
 | | |
 |---|---|
 | Conception et développement | Quentin Vasseur |
-| Formation | BTS CRSA, lycée Condorcet |
+| Ressources | BTS CRSA, lycée Condorcet |
 | Développé avec | Claude, assistant IA d'Anthropic |
 | Composant tiers | Microsoft Edge WebView2 (affichage de l'interface), © Microsoft Corporation |
 
