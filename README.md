@@ -45,6 +45,32 @@ Tableau des variables, tableau des antériorités, export PDF.
 **Accompagnement**
 Tutoriels intégrés, exemples prêts à ouvrir, et deux modes d'interface : Basique pour débuter, Étendu pour aller plus loin.
 
-## Auteur
+## Crédits
 
-Quentin Vasseur, BTS CRSA, lycée Condorcet.
+| | |
+|---|---|
+| Conception et développement | Quentin Vasseur |
+| Formation | BTS CRSA, lycée Condorcet |
+| Développé avec | Claude, assistant IA d'Anthropic |
+| Composant tiers | Microsoft Edge WebView2 (affichage de l'interface), © Microsoft Corporation |
+
+## Mentions légales
+
+**Éditeur**
+GC-SUITE est édité par Quentin Vasseur, à titre personnel et non commercial.
+
+**Hébergement**
+Le projet et les fichiers à télécharger sont hébergés par GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.
+
+**Propriété intellectuelle**
+© 2026 Quentin Vasseur. Tous droits réservés.
+Le logiciel, son interface, ses visuels et la vidéo de présentation sont protégés par le droit d'auteur. Le téléchargement et l'utilisation de GC-SUITE sont gratuits. Toute copie, modification, décompilation ou redistribution, en tout ou partie, est interdite sans l'accord écrit de l'auteur.
+GC-SUITE est un logiciel à but éducatif : il ne doit pas être vendu ni intégré à une offre commerciale.
+
+Le GRAFCET (norme IEC 60848) et le GEMMA sont des outils de description normalisés ou publics ; GC-SUITE n'est affilié à aucun organisme de normalisation. Les noms Microsoft, Windows, GitHub, Claude et Anthropic appartiennent à leurs propriétaires respectifs.
+
+**Absence de garantie**
+GC-SUITE est fourni « tel quel », sans garantie d'aucune sorte. C'est un outil d'apprentissage et de simulation : il ne doit pas servir à piloter une installation réelle. L'auteur ne pourra être tenu responsable d'un dommage lié à son utilisation.
+
+**Données personnelles**
+GC-SUITE ne collecte et n'envoie aucune donnée personnelle. Les fichiers et le profil (prénom, mode d'interface) restent sur l'ordinateur de l'utilisateur. La seule connexion à internet sert à vérifier l'existence d'une nouvelle version auprès de GitHub ; comme pour toute requête web, GitHub reçoit alors l'adresse IP de l'ordinateur.
