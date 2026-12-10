@@ -12,6 +12,8 @@ La vidéo en haute qualité est disponible ici : [GC-SUITE-presentation.mp4](vid
 
 La dernière version se trouve dans la section [Releases](../../releases/latest). Téléchargez `GC-SUITE.exe` puis lancez-le : aucune installation n'est nécessaire.
 
+Si le téléchargement de l'exe est bloqué (réseau d'établissement, antivirus), prenez le fichier `.zip` de la même version : faites un clic droit dessus, choisissez **Extraire tout**, puis lancez `GC-SUITE.exe` depuis le dossier extrait.
+
 Configuration requise : Windows 10 ou 11.
 
 Le fichier n'étant pas signé numériquement, Windows peut afficher l'avertissement « Éditeur inconnu ». Cliquez sur **Exécuter** (ou sur **Informations complémentaires**, puis **Exécuter quand même**).
