@@ -1,4 +1,4 @@
-<p align="center"><img src="images/banniere.webp" width="100%" alt="GC-SUITE, version 3.6.0"></p>
+<p align="center"><img src="images/banniere-3.6.webp" width="100%" alt="GC-SUITE, version 3.6.0"></p>
 
 <p align="center">
 <b>Le logiciel d'automatisme pour l'enseignement.</b><br>
