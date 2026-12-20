@@ -1,8 +1,4 @@
-<p align="center"><img src="images/banniere.webp" width="100%" alt="Maquette 3D d'une ligne de remplissage avec deux robots, dans GC-SUITE"></p>
-
-<p align="center"><img src="images/logo.png" width="72" alt="Logo GC-SUITE"></p>
-
-<h1 align="center">GC-SUITE</h1>
+<p align="center"><img src="images/banniere.webp" width="100%" alt="GC-SUITE, version 3.6.0"></p>
 
 <p align="center">
 <b>Le logiciel d'automatisme pour l'enseignement.</b><br>
@@ -26,9 +22,9 @@ GRAFCET, GEMMA, pupitre, maquette 3D et simulation dans une seule application.
 
 <div align="center">
 
-| 6 robots | 11 outils | 30 élèves | 2 langues | 1 fichier |
-|:---:|:---:|:---:|:---:|:---:|
-| en 3D | de robot | par évaluation | français, anglais | sans installation |
+| 30 élèves | 2 langues | 1 fichier |
+|:---:|:---:|:---:|
+| par évaluation | français, anglais | sans installation |
 
 </div>
 
@@ -61,9 +57,9 @@ Il s'adresse aux élèves et aux étudiants (bac pro, BTS, IUT) comme aux enseig
 
 ## Vidéo
 
-https://github.com/user-attachments/assets/c8c5e3c2-0c91-478d-b81e-fc6c22a5c656
+https://github.com/user-attachments/assets/dee8105f-9400-48f9-9780-d904ccc35ab7
 
-Cette vidéo présente la version 3.5. Elle est aussi disponible en haute qualité : [GC-SUITE-presentation.mp4](video/GC-SUITE-presentation.mp4).
+La version en haute qualité est ici : [GC-SUITE-presentation.mp4](video/GC-SUITE-presentation.mp4).
 
 ## Téléchargement
 
@@ -152,10 +148,10 @@ Vérins, convoyeurs, capteurs, usinage : on glisse les objets dans la scène et 
 <tr>
 <td width="50%" valign="top">
 
-<img src="images/logi.webp" width="100%" alt="Centre logistique 3D en marche">
+<img src="images/convoyeurs.webp" width="100%" alt="Convoyeurs 3D transportant des cartons">
 
-**Convoyeurs et logistique**<br>
-Aiguillage, ascenseur, virages, tri : des exemples complets prêts à ouvrir.
+**Convoyeurs**<br>
+Tapis, virages, aiguillages, ascenseurs : les pièces avancent en temps réel pendant la simulation.
 
 </td>
 <td width="50%" valign="top">
